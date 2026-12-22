@@ -1,5 +1,5 @@
 -- =====================================================================
--- ddl.sql  |  ProdHouse DB  |  Kelompok 1 (LB20)
+-- ddl.sql  |  SetLoka  |  Kelompok 1 (LB20)
 -- PostgreSQL 16+ (target PostgreSQL 18). Jalankan PERTAMA, di database kosong.
 -- Isi: ekstensi, ENUM, 18 tabel + constraint, index.
 -- Konvensi: snake_case, PK IDENTITY, created_at/updated_at TIMESTAMPTZ.

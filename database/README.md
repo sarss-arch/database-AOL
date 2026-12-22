@@ -1,4 +1,4 @@
-# Database ProdHouse DB (Kelompok 1, LB20)
+# Database SetLoka (Kelompok 1, LB20)
 
 Skema PostgreSQL 18 (diuji di PostgreSQL 16.15) untuk Production House Management System.
 18 tabel, 7 ENUM, 11 trigger function, 4 function, 2 procedure, 4 view, 1 materialized view, 4 role.
@@ -13,8 +13,12 @@ Skema PostgreSQL 18 (diuji di PostgreSQL 16.15) untuk Production House Managemen
 | 4 | `dml.sql` | data dummy (jumlah baris ada di komentar atas file) |
 | 5 | `roles.sql` | role dan GRANT |
 | opsional | `queries.sql` | 12 query kompleks (Chapter 5) |
-| opsional | `demo_salah.sql` | skrip input salah TD-01..TD-12 (otomatis di-ROLLBACK) |
+| opsional | `demo_salah.sql` | skrip input salah TD-01..TD-12, untuk psql (pesan NOTICE, otomatis di-ROLLBACK) |
+| opsional | `demo_salah_sqleditor.sql` | sama, tapi untuk SQL Editor Supabase: hasil jadi SATU tabel, tanpa perintah psql |
 | opsional | `reset.sql` | hapus semua objek untuk mengulang dari nol |
+| opsional | `hapus_client.sql` | hapus satu client beserta semua project-nya (isi `v_client` dulu) |
+| opsional | `hapus_transaksi.sql` | kosongkan project, jadwal, tagihan, pembayaran, audit; data master tetap |
+| opsional | `hapus_semua_data.sql` | kosongkan semua tabel; lanjutkan dengan `dml.sql` untuk data dummy awal |
 
 Cara cepat (psql, dari folder ini):
 
@@ -38,7 +42,9 @@ Password semua akun: `demo12345` (disimpan sebagai hash bcrypt, kompatibel denga
 - Konflik jadwal, crew, dan stok memakai SQLSTATE **23P01** (juga dipakai EXCLUDE): petakan ke HTTP 409.
   Pesan sudah berbahasa Indonesia dan memuat kode aturan, mis. `[AB-09] Stok Sony FX6 tidak cukup ...`.
 - Aturan lain: `P0001` + `[AB-xx]` di pesan (tagihan melebihi nilai project, DP belum lunas, dll.).
-  `23505` = duplikat (UNIQUE), `23503` = masih dipakai (FK RESTRICT), `23514` = CHECK gagal.
+  `23505` = duplikat (UNIQUE), `23503` atau `23001` = masih dipakai (FK RESTRICT, tergantung versi PostgreSQL), `23514` = CHECK gagal.
+- Tombol hapus client, produser, lokasi, dan crew: jangan `DELETE`, pakai `UPDATE ... SET is_active = false` (AB-16).
+  Kalau tetap `DELETE`, tangkap `23503`/`23001` dan balas HTTP 409. `ON DELETE RESTRICT` jangan dihapus dari `ddl.sql`.
 - Agar audit_log tahu siapa pelakunya, set di awal transaksi: `SELECT set_config('app.user_id', '<user_id>', true);`
 - Catat pembayaran lewat `CALL sp_catat_pembayaran(tagihan_id, tgl, jumlah, metode, bukti_ref)`.
   Status tagihan, pengecekan bayar berlebih, dan rollback ditangani database.

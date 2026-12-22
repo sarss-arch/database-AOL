@@ -1,5 +1,5 @@
 -- =====================================================================
--- demo_salah_sqleditor.sql | ProdHouse DB | versi untuk SQL Editor Supabase (tanpa perintah psql)
+-- demo_salah_sqleditor.sql | SetLoka | versi untuk SQL Editor Supabase (tanpa perintah psql)
 -- Jalankan setelah dml.sql. Tempel SELURUH isi file, klik Run (jika muncul dialog, pilih Run query).
 -- Hasil: SATU tabel di bawah (kode skenario + hasil). DITOLAK = aturan bekerja.
 -- Setiap skenario dijalankan di "sandbox" yang otomatis dibatalkan, jadi data dummy TIDAK berubah.

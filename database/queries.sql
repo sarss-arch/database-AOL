@@ -1,5 +1,5 @@
 -- =====================================================================
--- queries.sql  |  ProdHouse DB  |  12 query kompleks untuk demo (PRD bagian 17)
+-- queries.sql  |  SetLoka  |  12 query kompleks untuk demo (PRD bagian 17)
 -- Jalankan setelah dml.sql. Tanggal contoh bisa diganti sesuai kebutuhan demo.
 -- Query 4 dan 5 memakai tanggal contoh 2026-12-12 (dua jadwal bersamaan di data dummy).
 -- =====================================================================

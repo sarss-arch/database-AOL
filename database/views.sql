@@ -1,5 +1,5 @@
 -- =====================================================================
--- views.sql  |  ProdHouse DB
+-- views.sql  |  SetLoka
 -- Jalankan KETIGA (setelah functions.sql). Isi: 4 view + 1 materialized view.
 -- Agregasi dipisah per CTE/subquery supaya JOIN tidak menggandakan baris.
 -- =====================================================================

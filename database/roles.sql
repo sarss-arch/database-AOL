@@ -1,5 +1,5 @@
 -- =====================================================================
--- roles.sql  |  ProdHouse DB  |  role database dan GRANT (PRD bagian 13)
+-- roles.sql  |  SetLoka  |  role database dan GRANT (PRD bagian 13)
 -- Jalankan sebagai superuser/pemilik database, SETELAH ddl, functions, views, dml.
 -- Role di bawah adalah "group role" tanpa login. Aplikasi (backend) membuat satu
 -- login role lalu memberinya salah satu role ini, lihat contoh di akhir file.

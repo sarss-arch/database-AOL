@@ -1,5 +1,5 @@
 -- =====================================================================
--- dml.sql  |  ProdHouse DB  |  data dummy (semua data fiktif)
+-- dml.sql  |  SetLoka  |  data dummy (semua data fiktif)
 -- Jalankan KEEMPAT (setelah ddl.sql, functions.sql, views.sql).
 -- Dibuat oleh generator deterministik; aman dijalankan ulang (TRUNCATE di awal).
 --

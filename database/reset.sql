@@ -1,5 +1,5 @@
 -- =====================================================================
--- reset.sql  |  ProdHouse DB  |  HAPUS semua objek ProdHouse (opsional)
+-- reset.sql  |  SetLoka  |  HAPUS semua objek SetLoka (opsional)
 -- Dipakai untuk mengulang dari nol di database yang sama.
 -- PERHATIAN: semua data di tabel-tabel ini ikut hilang.
 -- =====================================================================

@@ -1,5 +1,5 @@
 -- =====================================================================
--- demo_salah.sql  |  ProdHouse DB  |  skrip demo input yang SENGAJA SALAH (PRD 17 dan 19.1)
+-- demo_salah.sql  |  SetLoka  |  skrip demo input yang SENGAJA SALAH (PRD 17 dan 19.1)
 -- Jalankan setelah dml.sql, mis.:  psql -d prodhouse -f demo_salah.sql
 -- Seluruh skrip dibungkus BEGIN ... ROLLBACK, jadi data dummy tidak berubah.
 -- Setiap skenario mencetak NOTICE: "DITOLAK" = constraint/trigger bekerja.

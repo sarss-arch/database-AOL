@@ -1,5 +1,5 @@
 -- =====================================================================
--- functions.sql  |  ProdHouse DB
+-- functions.sql  |  SetLoka
 -- Jalankan KEDUA (setelah ddl.sql). Isi: function, trigger, stored procedure.
 -- Kode error: konflik jadwal/crew/stok memakai SQLSTATE 23P01 (sama dengan
 -- EXCLUDE) agar backend cukup memetakan satu kode ke HTTP 409.
