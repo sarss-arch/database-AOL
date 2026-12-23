@@ -1,6 +1,6 @@
-# Frontend HOUSE
+# Frontend SetLoka
 
-Tampilan web untuk ProdHouse DB, terhubung ke `backend/` (Express) dan `database/` (PostgreSQL) di repository `database-AOL`.
+Tampilan web untuk SetLoka, terhubung ke `backend/` (Express) dan `database/` (PostgreSQL) di repository `database-AOL`.
 
 React 18, Vite 6, Tailwind CSS 3, React Router 7, FullCalendar 6, Recharts 2, font Poppins.
 
@@ -8,7 +8,7 @@ React 18, Vite 6, Tailwind CSS 3, React Router 7, FullCalendar 6, Recharts 2, fo
 
 Taruh folder `frontend` ini sejajar dengan `backend` dan `database`. Butuh Node.js 20 atau lebih baru.
 
-1. Jalankan backend dulu sesuai `backend/README.md`, sampai muncul `ProdHouse API jalan di http://localhost:3000/api/v1`.
+1. Jalankan backend dulu sesuai `backend/README.md`, sampai muncul `SetLoka API jalan di http://localhost:3000/api/v1`.
 2. Buka terminal kedua:
 
    ```bash
@@ -46,7 +46,7 @@ src/
 
 ## Tema terang dan gelap
 
-Tombol bulan/matahari di kanan atas mengganti tema. Pilihan tersimpan di browser (`house_tema`); awalnya terang.
+Tombol bulan/matahari di kanan atas mengganti tema. Pilihan tersimpan di browser (`setloka_tema`); awalnya terang.
 Warna kedua tema ada di `src/index.css`: `:root` untuk terang, `[data-tema='gelap']` untuk gelap. `tailwind.config.js` hanya memberi nama warnanya (`bg-panel`, `text-redup`, dan seterusnya).
 
 Logo ada di `src/assets`. Satu gambar dipakai di kedua tema, warnanya diatur oleh `--logo`.
@@ -73,6 +73,6 @@ Pencarian, filter, urut, dan pagination (F-38, F-39) ada di komponen `Tabel`.
 | Gejala | Solusi |
 |---|---|
 | "Server tidak bisa dihubungi" | Backend belum jalan, atau `VITE_BACKEND_URL` tidak sesuai port backend. |
-| "Port backend sedang dipakai program lain" | Project lain berjalan di port 3000. Matikan dengan Ctrl+C di terminalnya, lalu jalankan backend HOUSE. |
+| "Port backend sedang dipakai program lain" | Project lain berjalan di port 3000. Matikan dengan Ctrl+C di terminalnya, lalu jalankan backend SetLoka. |
 | "Terlalu banyak percobaan login" | Backend membatasi 10 kali gagal per 15 menit. Tunggu, atau jalankan ulang backend. |
 | Kembali ke halaman login | Token berlaku 8 jam. Masuk lagi. |

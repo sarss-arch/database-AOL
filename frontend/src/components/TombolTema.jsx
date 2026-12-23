@@ -6,7 +6,7 @@ export default function TombolTema({ className = '' }) {
   const [tema, setTema] = useState(document.documentElement.dataset.tema);
   useEffect(() => {
     document.documentElement.dataset.tema = tema;
-    localStorage.setItem('house_tema', tema);
+    localStorage.setItem('setloka_tema', tema);
   }, [tema]);
   const gelap = tema === 'gelap';
   const label = gelap ? 'Ganti ke mode terang' : 'Ganti ke mode gelap';

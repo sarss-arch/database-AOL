@@ -64,7 +64,7 @@ GRANT SELECT ON client, produser, jenis_project, jabatan, crew, lokasi, kategori
 
 -- ---------------------------------------------------------------------
 -- Contoh login role untuk backend (ganti password, jangan di-commit ke GitHub):
---   CREATE ROLE prodhouse_api LOGIN PASSWORD 'GANTI_DENGAN_PASSWORD_KUAT' IN ROLE app_admin;
+--   CREATE ROLE setloka_api LOGIN PASSWORD 'GANTI_DENGAN_PASSWORD_KUAT' IN ROLE app_admin;
 -- Backend lalu men-set user aplikasi per request agar tercatat di audit_log:
 --   SELECT set_config('app.user_id', '3', true);   -- true = hanya berlaku di transaksi ini
 -- ---------------------------------------------------------------------

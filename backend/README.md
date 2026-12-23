@@ -1,6 +1,6 @@
-# Backend ProdHouse DB (Kelompok 1, LB20)
+# Backend SetLoka (Kelompok 1, LB20)
 
-REST API untuk ProdHouse DB: Node.js 20+ + Express 5 + PostgreSQL (Supabase).
+REST API untuk SetLoka: Node.js 20+ + Express 5 + PostgreSQL (Supabase).
 Semua modul PRD bagian 8 sudah ada: M1 login & hak akses sampai M12 audit log.
 
 | Lapisan | Library |
@@ -55,7 +55,7 @@ Kalau berhasil muncul:
 
 ```
 [db] terhubung ke database "postgres" (PostgreSQL 17.x)
-[api] ProdHouse API jalan di http://localhost:3000/api/v1
+[api] SetLoka API jalan di http://localhost:3000/api/v1
 ```
 
 `npm run dev` otomatis restart setiap file disimpan. Untuk mode biasa: `npm start`.
@@ -74,7 +74,7 @@ Akun demo (dibuat Kyoko di `dml.sql`), password semua **`demo12345`**:
 | nadia.permata@prodhouse.id | produser |
 | yoga.aditya@prodhouse.id | produser |
 
-**Pakai Postman (disarankan):** Import `docs/ProdHouse-API.postman_collection.json`.
+**Pakai Postman (disarankan):** Import `docs/SetLoka-API.postman_collection.json`.
 Jalankan request **Auth → Login (admin)** dulu; token otomatis disimpan dan dipakai request lain.
 
 **Atau pakai curl:**
@@ -100,11 +100,11 @@ Test **menghapus dan mengisi ulang** database, jadi wajib pakai PostgreSQL **lok
 
 1. Buat database kosong di PostgreSQL lokal (pgAdmin atau terminal):
    ```bash
-   createdb -U postgres prodhouse_test
+   createdb -U postgres setloka_test
    ```
 2. Jalankan test (ganti `PASSWORD` dengan password postgres lokal kamu):
    ```bash
-   TEST_DATABASE_URL=postgresql://postgres:PASSWORD@localhost:5432/prodhouse_test npm test
+   TEST_DATABASE_URL=postgresql://postgres:PASSWORD@localhost:5432/setloka_test npm test
    ```
    Test otomatis menjalankan `reset.sql`, `ddl.sql`, `functions.sql`, `views.sql`, `dml.sql` dari folder `database/`.
 

@@ -1,6 +1,6 @@
 -- =====================================================================
 -- setup.sql  |  jalankan semua skrip berurutan dengan psql, dari folder database/:
---     psql -d prodhouse -v ON_ERROR_STOP=1 -f setup.sql
+--     psql -d setloka -v ON_ERROR_STOP=1 -f setup.sql
 -- (\i hanya dikenali psql. Di pgAdmin/DBeaver jalankan file satu per satu sesuai urutan.)
 -- =====================================================================
 \i ddl.sql

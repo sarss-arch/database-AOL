@@ -1,6 +1,6 @@
 // Satu pintu untuk semua request ke backend (/api/v1).
 const BASE = '/api/v1';
-const KUNCI_TOKEN = 'house_token';
+const KUNCI_TOKEN = 'setloka_token';
 
 export const token = {
   ambil: () => localStorage.getItem(KUNCI_TOKEN),
@@ -48,9 +48,9 @@ async function kirim(method, path, { query, body } = {}) {
   if (res.ok) return res;
 
   const json = await res.json().catch(() => null);
-  // Ada jawaban, tapi formatnya bukan dari backend HOUSE: biasanya port-nya dipakai project lain.
+  // Ada jawaban, tapi formatnya bukan dari backend SetLoka: biasanya port-nya dipakai project lain.
   if (res.status < 500 && !json?.error?.message) {
-    throw new ApiError(res.status, 'SALAH_SERVER', 'Port backend sedang dipakai program lain. Matikan program itu, lalu jalankan backend HOUSE.');
+    throw new ApiError(res.status, 'SALAH_SERVER', 'Port backend sedang dipakai program lain. Matikan program itu, lalu jalankan backend SetLoka.');
   }
   // Proxy membalas 5xx tanpa JSON kalau backend mati.
   if (!json?.error) throw new ApiError(res.status, 'OFFLINE', 'Server tidak bisa dihubungi. Pastikan backend sedang berjalan.');

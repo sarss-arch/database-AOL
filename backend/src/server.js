@@ -22,7 +22,7 @@ async function start() {
   setInterval(refreshTagihan, 6 * 60 * 60 * 1000).unref();
 
   const server = app.listen(env.port, () => {
-    console.log(`[api] ProdHouse API jalan di http://localhost:${env.port}/api/v1`);
+    console.log(`[api] SetLoka API jalan di http://localhost:${env.port}/api/v1`);
   });
 
   const shutdown = () => {

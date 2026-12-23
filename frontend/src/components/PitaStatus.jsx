@@ -1,6 +1,6 @@
 import { ALUR_PROJECT, labelStatus } from '../lib/konstanta';
 
-/** Alur status project sebagai pita film, mengikuti motif di logo HOUSE. */
+/** Alur status project sebagai pita film. */
 export default function PitaStatus({ status }) {
   const batal = status === 'batal';
   const posisi = ALUR_PROJECT.indexOf(status);

@@ -23,10 +23,10 @@ Skema PostgreSQL 18 (diuji di PostgreSQL 16.15) untuk Production House Managemen
 Cara cepat (psql, dari folder ini):
 
 ```bash
-createdb prodhouse
-psql -d prodhouse -v ON_ERROR_STOP=1 -f setup.sql
-psql -d prodhouse -f queries.sql
-psql -d prodhouse -f demo_salah.sql      # lihat pesan NOTICE: DITOLAK = aturan bekerja
+createdb setloka
+psql -d setloka -v ON_ERROR_STOP=1 -f setup.sql
+psql -d setloka -f queries.sql
+psql -d setloka -f demo_salah.sql      # lihat pesan NOTICE: DITOLAK = aturan bekerja
 ```
 
 Di pgAdmin/DBeaver jalankan file satu per satu sesuai urutan (`setup.sql` memakai `\i`, hanya psql).
@@ -71,10 +71,10 @@ Password semua akun: `demo12345` (disimpan sebagai hash bcrypt, kompatibel denga
 ## Backup dan restore (M12)
 
 ```bash
-pg_dump -Fc -d prodhouse -f prodhouse_backup.dump          # backup (format custom)
-createdb prodhouse_restore
-pg_restore -d prodhouse_restore --no-owner prodhouse_backup.dump
-pg_dump -d prodhouse --schema-only -f prodhouse_schema.sql # hanya struktur
+pg_dump -Fc -d setloka -f setloka_backup.dump          # backup (format custom)
+createdb setloka_restore
+pg_restore -d setloka_restore --no-owner setloka_backup.dump
+pg_dump -d setloka --schema-only -f setloka_schema.sql # hanya struktur
 ```
 
 ## Pengujian

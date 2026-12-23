@@ -1,7 +1,7 @@
 {
-  "name": "prodhouse-backend",
+  "name": "setloka-backend",
   "version": "1.0.0",
-  "description": "REST API ProdHouse DB (Final Project Database Technology, Kelompok 1 LB20)",
+  "description": "REST API SetLoka (Final Project Database Technology, Kelompok 1 LB20)",
   "type": "module",
   "main": "src/server.js",
   "scripts": {

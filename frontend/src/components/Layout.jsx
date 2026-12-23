@@ -61,7 +61,7 @@ export default function Layout() {
       <div className="mx-auto max-w-[1400px] lg:px-6">
         <div className="relative z-30 rounded-b-[32px] bg-panel px-5 pb-7 shadow-lembut sm:px-10">
           <div className="flex h-20 items-center gap-4">
-            <NavLink to="/dashboard" aria-label="HOUSE, ke dashboard"><Logo className="h-10" /></NavLink>
+            <NavLink to="/dashboard" aria-label="SetLoka, ke dashboard"><Logo className="h-7" /></NavLink>
             <nav aria-label="Menu utama" className="ml-4 hidden flex-1 items-center border-l border-garis pl-4 lg:flex">
               {menu.map(([a, b]) => (Array.isArray(b) ? (
                 <Turun key={a} kelasTombol={itemAtas(b.some(([to]) => pathname.startsWith(to)))} tombol={<>{a}<ChevronDown size={15} aria-hidden /></>}>

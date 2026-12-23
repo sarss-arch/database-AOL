@@ -1,6 +1,6 @@
 -- =====================================================================
 -- demo_salah.sql  |  SetLoka  |  skrip demo input yang SENGAJA SALAH (PRD 17 dan 19.1)
--- Jalankan setelah dml.sql, mis.:  psql -d prodhouse -f demo_salah.sql
+-- Jalankan setelah dml.sql, mis.:  psql -d setloka -f demo_salah.sql
 -- Seluruh skrip dibungkus BEGIN ... ROLLBACK, jadi data dummy tidak berubah.
 -- Setiap skenario mencetak NOTICE: "DITOLAK" = constraint/trigger bekerja.
 -- (Di pgAdmin lihat tab Messages.)

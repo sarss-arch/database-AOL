@@ -1,6 +1,6 @@
 {
   "info": {
-    "name": "ProdHouse API",
+    "name": "SetLoka API",
     "description": "Kelompok 1 LB20. Jalankan \"Auth > Login\" dulu: token disimpan otomatis ke variabel {{token}}.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },

@@ -1,7 +1,7 @@
 import { useParams } from 'react-router-dom';
 import { Printer } from 'lucide-react';
 import { get } from '../api/http';
-import logo from '../assets/logo-cetak.png';
+import logo from '../assets/logo-cetak.svg';
 import { Tombol, Tunggu } from '../components/ui';
 import { rupiah, tgl } from '../lib/format';
 import { labelStatus, METODE, TAHAP } from '../lib/konstanta';
@@ -23,7 +23,7 @@ export default function InvoiceCetak() {
         {({ invoice: t, project: p }) => (
           <article className="rounded-lg bg-white p-8 text-[#0c2036] sm:p-12 print:rounded-none print:p-0">
             <header className="flex flex-wrap items-start justify-between gap-6 border-b border-[#c9d5e1] pb-6">
-              <img src={logo} alt="HOUSE, Production House Management System" className="w-60" />
+              <img src={logo} alt="SetLoka, Production House Management System" className="w-60" />
               <div className="text-right"><h1 className="text-2xl font-semibold">Invoice</h1><p className="mt-1 font-medium">{t.no_invoice}</p><p className="text-[#4a6078]">{labelStatus(t.status_efektif)}</p></div>
             </header>
             <div className="grid gap-6 py-6 sm:grid-cols-2 print:grid-cols-2">

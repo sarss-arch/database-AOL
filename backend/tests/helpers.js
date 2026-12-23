@@ -8,7 +8,7 @@ import pg from 'pg';
 
 const url = process.env.TEST_DATABASE_URL;
 if (!url) {
-  throw new Error('Isi TEST_DATABASE_URL dengan database PostgreSQL LOKAL, mis. postgresql://postgres:password@localhost:5432/prodhouse_test');
+  throw new Error('Isi TEST_DATABASE_URL dengan database PostgreSQL LOKAL, mis. postgresql://postgres:password@localhost:5432/setloka_test');
 }
 const host = new URL(url).hostname;
 if (!['localhost', '127.0.0.1', '::1'].includes(host)) {

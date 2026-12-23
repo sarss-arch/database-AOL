@@ -1,5 +1,5 @@
 // Test integrasi API (PRD 19.2 TA-01..TA-08 + aturan database lewat API).
-// Jalankan: TEST_DATABASE_URL=postgresql://...@localhost:5432/prodhouse_test npm test
+// Jalankan: TEST_DATABASE_URL=postgresql://...@localhost:5432/setloka_test npm test
 import { after, before, describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import request from 'supertest';

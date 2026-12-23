@@ -1,4 +1,4 @@
-# Dokumentasi API ProdHouse DB
+# Dokumentasi API SetLoka
 
 Base URL: `http://localhost:3000/api/v1`
 Semua endpoint kecuali `/health` dan `/auth/login` butuh header `Authorization: Bearer <token>`.
