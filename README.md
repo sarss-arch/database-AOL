@@ -12,7 +12,7 @@ Final Project Database Technology, Kelompok 1, kelas LB20, BINUS University.
 | Kode program dan query | https://github.com/sarss-arch/database-AOL |
 | Video presentasi | https://drive.google.com/drive/folders/1fpAKodcGGK62kI8Yl01cPficmVZzgHHe |
 | Diagram ERD (draw.io) | https://drive.google.com/drive/folders/1QH4UeprlB1hxWWuYNPxP3q97Wcb0r3cd |
-| Drive kelompok (dataset, laporan, PPT) | https://drive.google.com/drive/folders/1foTVJKJnYSUi5SnQzrrT0cY_lxAh4C2_ |
+| Drive kelompok (dataset, laporan, PPT) | [https://drive.google.com/drive/folders/1foTVJKJnYSUi5SnQzrrT0cY_lxAh4C2_](https://drive.google.com/drive/folders/1foTVJKJnYSUi5SnQzrrT0cY_lxAh4C2_?usp=sharing) |
 
 ## Akun demo
 
