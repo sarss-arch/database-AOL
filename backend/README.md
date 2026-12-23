@@ -178,3 +178,16 @@ backend/
 | Frontend kena error CORS | Tambahkan alamat frontend ke `CORS_ORIGIN` di `.env` (pisah koma). |
 | `401 Sesi sudah berakhir` | Token berlaku 8 jam, login ulang. |
 | `429 Terlalu banyak percobaan login` | Tunggu 15 menit (pembatasan 10 kali gagal per IP). |
+
+## Deploy ke Vercel
+
+`vercel.json` di folder utama repo membuat satu project: web dari `frontend/dist`, dan API Express lewat `api/index.js`.
+
+Environment variable yang wajib diisi di Vercel:
+
+| Nama | Isi |
+|---|---|
+| `DATABASE_URL` | Connection string **Transaction pooler** Supabase (port **6543**, bukan 5432) |
+| `JWT_SECRET` | String acak minimal 32 karakter |
+
+Transaction pooler dipakai karena Vercel bisa menjalankan banyak salinan backend sekaligus, sedangkan Session pooler membatasi jumlah koneksi.
